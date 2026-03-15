@@ -1,0 +1,34 @@
+# deps
+node_modules/
+.pnp
+.pnp.js
+
+# next
+.next/
+out/
+
+# env
+.env
+.env.local
+.env.*.local
+
+# db & uploads
+data/
+public/uploads/videos/
+public/uploads/audio/
+public/uploads/thumbnails/
+public/uploads/avatars/
+public/uploads/rotations/
+drizzle/
+
+# logs
+*.log
+logs/
+
+# os
+.DS_Store
+Thumbs.db
+
+# misc
+*.tsbuildinfo
+next-env.d.ts

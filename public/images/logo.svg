@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 40" fill="none">
+  <rect width="32" height="32" rx="8" x="0" y="4" fill="#7C3AED"/>
+  <path d="M8 14L8 26M8 14C8 14 13 17 15 19C17 21 22 24 22 24M8 24C8 24 13 21 15 19C17 17 22 14 22 14M22 14L22 26" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="40" y="26" font-family="system-ui, sans-serif" font-weight="700" font-size="18" fill="#f5f5f5">Stream</text>
+  <text x="104" y="26" font-family="system-ui, sans-serif" font-weight="300" font-size="18" fill="#a78bfa">Flow</text>
+</svg>
